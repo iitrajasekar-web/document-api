@@ -62,3 +62,10 @@ def home():
     return {
         "message": "Document Management API Running"
     }
+
+@app.get("/")
+def home():
+
+    return {
+        "message": "Document Management API Running"
+    }
